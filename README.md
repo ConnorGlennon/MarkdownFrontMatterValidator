@@ -24,3 +24,10 @@ python3 <your_location>/validate_frontmatter.py --schema <your_location><your_sc
 ```
 
 ---
+
+## TODO
+
+- Add guide to using the script
+- Add guide to inputs
+- Add guide to outputs
+- Add guide to adding to your project
